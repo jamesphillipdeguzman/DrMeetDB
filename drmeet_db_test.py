@@ -12,7 +12,7 @@ DB_USER = os.environ.get("DB_USER_TEST")
 DB_PORT = int(os.environ.get("DB_PORT_TEST")) # Convert the port to an integer
 DB_PASSWORD = os.environ.get("DB_PASSWORD_TEST")
 
-# Connect to my cloud database using the credentials from my env file
+# Connect to my local database using the credentials from my env file
 conn = mysql.connector.connect(
     host=DB_HOST,
     user=DB_USER,
