@@ -1,0 +1,4 @@
+SHOW DATABASES;
+USE drmeet_db;
+SHOW TABLES;
+SELECT * FROM patients;
