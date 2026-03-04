@@ -1,1 +1,30 @@
+# Environment
 .env
+venv/
+
+# Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Logs and runtime
+*.log
+*.sqlite3
+*.pid
+*.sock
+
+# OS files
+.DS_Store
+Thumbs.db
