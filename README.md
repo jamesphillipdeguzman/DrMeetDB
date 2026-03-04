@@ -15,17 +15,29 @@ The project separates the database schema from the Python application.
 
 ## Technologies I Used:
 
-[DrMeetDB Explained: SQL Relational Database (CSE310 Module 1 | Part 1 of 3)](https://www.youtube.com/watch?v=o_TTiuc_8jU)
+Python 3
+
+SQL
+
+SQLAlchemy
+
+MySQL
+
+mysql-connector-python
+
+python-dotenv
+
+[DrMeetDB Explained: SQL Relational Database (CSE310 Module 1 | Part 1 of 3) - UPDATED](https://youtu.be/Y_H0pk8KxBI?si=XHkq7uLESQ8_B9HR)
 
 # Development Environment
 
 MySQL Workbench
 
-localhost
+Localhost
 
-mysql-connector-python
+Python 3
 
-python-dotenv
+MySQL
 
 **The language I used is Python 3 and MySQL.**
 
